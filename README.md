@@ -1,13 +1,15 @@
-# open-apply
+# open-apply: job search automation for you and your AI agent
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/open-apply?color=blue&label=version)](https://github.com/SpaceCorps/open-apply/releases/latest)
 [![CI](https://github.com/SpaceCorps/open-apply/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/open-apply/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/open-apply/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A command-line tool and agent interface for running a job search. It finds postings in legitimate public feeds, prepares materials per job, records every application, and tracks whether and when employers answer. Built in Rust 2024 so an AI agent such as Claude Code can drive it end to end, and so a person can read what it did.
+**open-apply is a command-line job application tracker and agent interface for running a job search.** It finds postings in legitimate public feeds, prepares materials per job, records every application, and tracks whether and when employers answer. Built in Rust 2024 so an AI agent such as Claude Code can drive it end to end, and so a person can read what it did.
 
 `open-apply` is the system of record. It does not apply for you: you (or your agent) apply in a browser, on LinkedIn, a company ATS or by email, and `open-apply` supplies the data for the form and records the result.
+
+[Install](#installation) | [Quickstart](#quickstart) | [Commands](#command-reference) | [Agent workflow](#agent-workflow-loop) | [Documentation](https://spacecorps.github.io/open-apply/)
 
 ---
 
@@ -609,6 +611,16 @@ What is deliberately simple today:
 - The release workflow builds five targets, matching the Gmail-Cli workflow, and has not been run.
 
 Possible next steps: more public feeds (Workable, Recruitee, SmartRecruiters, Personio), a `config set` command, triage in more languages, a digest command for scheduled runs, and importing from other trackers.
+
+---
+
+## Related projects
+
+- [open-agents](https://github.com/SpaceCorps/open-agents): one interface over seven coding-agent CLIs, with memory between runs
+- [open-browser](https://github.com/SpaceCorps/open-browser): a persistent Chrome session for AI agents, one shell command per action
+- [Gmail CLI](https://github.com/SpaceCorps/Gmail-Cli): search, read and draft email from the terminal
+
+Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/SpaceCorps](https://github.com/SpaceCorps).
 
 ---
 
