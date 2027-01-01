@@ -125,8 +125,8 @@ fn metadata_matches_the_spdx_and_toolchain_conventions() {
     assert_eq!(read("rustfmt.toml").trim(), "max_width = 120\nuse_small_heuristics = \"Max\"");
     let license = read("LICENSE");
     assert!(license.starts_with("MIT License"));
-    assert!(license.contains("Copyright (c) 2026 Mikael Rinne"));
-    assert!(license.contains("Copyright (c) 2026 SpaceCorps"));
+    assert!(license.contains("Copyright (c) 2027 Mikael Rinne"));
+    assert!(license.contains("Copyright (c) 2027 SpaceCorps"));
 }
 
 fn workflow(name: &str) -> serde_norway::Value {
